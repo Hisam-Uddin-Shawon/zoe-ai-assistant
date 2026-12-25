@@ -1,0 +1,209 @@
+text,intent
+notepad kholo,open_app
+notepad open koro,open_app
+নোটপ্যাড খোলো,open_app
+open notepad,open_app
+calculator ta chalu koro,open_app
+ক্যালকুলেটর খোলো,open_app
+open calculator,open_app
+chrome kholo,open_app
+ক্রোম চালু করো,open_app
+launch chrome,open_app
+paint open kor,open_app
+পেইন্ট খোলো,open_app
+settings e jao,open_app
+সেটিংস খোলো,open_app
+open settings,open_app
+edge browser chalu koro,open_app
+ektu notepad ta khulo to,open_app
+youtube e jao,open_website
+youtube kholo,open_website
+ইউটিউব খোলো,open_website
+open youtube,open_website
+facebook kholo,open_website
+ফেসবুকে যাও,open_website
+open facebook,open_website
+gmail open koro,open_website
+জিমেইল খোলো,open_website
+go to gmail,open_website
+fb te dhuko,open_website
+ফেসবুক চালু করো,open_website
+go to facebook.com,open_website
+google e search koro dhaka weather,google_search
+google e khojo bangladesh cricket,google_search
+গুগলে সার্চ করো আজকের খবর,google_search
+সার্চ করো ঢাকার আবহাওয়া,google_search
+search for python tutorial,google_search
+google it best laptop 2026,google_search
+search koro bitcoin price,google_search
+khuje dao biryani recipe,google_search
+খুঁজে দাও কাছের হাসপাতাল,google_search
+search how to learn coding,google_search
+google koro dhaka to chittagong distance,google_search
+look up weather in sylhet,google_search
+গুগল করো বাংলাদেশের রাজধানী,google_search
+youtube e arijit er gaan bajao,youtube_play
+gaan bajao,youtube_play
+গান চালাও,youtube_play
+ইউটিউবে অর্ণবের গান চালাও,youtube_play
+play some music,youtube_play
+play lofi music on youtube,youtube_play
+ekta gaan chalao,youtube_play
+youtube e video chalao cooking,youtube_play
+play tahsan song,youtube_play
+gaan shunbo,youtube_play
+গান শুনতে চাই,youtube_play
+youtube e natok chalao,youtube_play
+play a video about space,youtube_play
+volume barao,volume_up
+volume bariye dao,volume_up
+ভলিউম বাড়াও,volume_up
+আওয়াজ বাড়াও,volume_up
+increase volume,volume_up
+turn up the volume,volume_up
+sound barao,volume_up
+awaj ektu barao,volume_up
+louder,volume_up
+শব্দ বাড়িয়ে দাও,volume_up
+volume komao,volume_down
+volume kamiye dao,volume_down
+ভলিউম কমাও,volume_down
+আওয়াজ কমাও,volume_down
+decrease volume,volume_down
+turn down the volume,volume_down
+sound komao,volume_down
+awaj ektu komao,volume_down
+quieter,volume_down
+শব্দ কমিয়ে দাও,volume_down
+mute koro,mute
+sound off koro,mute
+মিউট করো,mute
+শব্দ বন্ধ করো,mute
+mute the sound,mute
+awaj bondho koro,mute
+unmute koro,mute
+silent koro,mute
+mute,mute
+আওয়াজ বন্ধ করে দাও,mute
+screenshot nao,screenshot
+screenshot neo,screenshot
+স্ক্রিনশট নাও,screenshot
+take a screenshot,screenshot
+screen er chobi tolo,screenshot
+স্ক্রিনের ছবি তোলো,screenshot
+capture the screen,screenshot
+ss nao,screenshot
+ekta screenshot nie rakho,screenshot
+screen capture koro,screenshot
+computer bondho koro,shutdown
+pc shutdown koro,shutdown
+কম্পিউটার বন্ধ করো,shutdown
+শাটডাউন করো,shutdown
+shut down the computer,shutdown
+turn off pc,shutdown
+pc off kore dao,shutdown
+power off,shutdown
+laptop bondho kore dao,shutdown
+পিসি বন্ধ করে দাও,shutdown
+restart koro,restart
+pc restart dao,restart
+রিস্টার্ট করো,restart
+কম্পিউটার রিস্টার্ট দাও,restart
+restart the computer,restart
+reboot,restart
+abar chalu koro pc,restart
+reboot the system,restart
+laptop restart koro,restart
+আবার চালু করো কম্পিউটার,restart
+lock koro,lock
+pc lock kore dao,lock
+লক করো,lock
+কম্পিউটার লক করো,lock
+lock the screen,lock
+lock my computer,lock
+screen lock koro,lock
+তালা দাও স্ক্রিনে,lock
+lock pc,lock
+laptop lock koro,lock
+koyta baje,tell_time
+ekhon koyta baje,tell_time
+কয়টা বাজে,tell_time
+এখন কয়টা বাজে,tell_time
+what time is it,tell_time
+tell me the time,tell_time
+time koto,tell_time
+somoy koto,tell_time
+সময় কত,tell_time
+current time,tell_time
+aj koto tarikh,tell_date
+ajke ki bar,tell_date
+আজ কত তারিখ,tell_date
+আজকে কী বার,tell_date
+what is the date today,tell_date
+what day is it,tell_date
+today date,tell_date
+tarikh bolo,tell_date
+তারিখ বলো,tell_date
+which day is today,tell_date
+10 minute por mone koriye dio,set_reminder
+5 minute er timer dao,set_reminder
+১০ মিনিট পর মনে করিয়ে দিও,set_reminder
+৫ মিনিটের টাইমার দাও,set_reminder
+remind me in 15 minutes,set_reminder
+set a timer for 2 minutes,set_reminder
+30 minute por namaz er kotha mone koriye dio,set_reminder
+alarm dao 20 minute por,set_reminder
+১ ঘণ্টা পর মনে করাবে,set_reminder
+timer set koro 3 minute,set_reminder
+remind me to drink water in 30 minutes,set_reminder
+note rakho kal bazar korte hobe,take_note
+note likho meeting at 5,take_note
+নোট রাখো কাল বাজার করতে হবে,take_note
+লিখে রাখো রহিমকে ফোন করতে হবে,take_note
+take a note buy milk,take_note
+write down call mom tonight,take_note
+likhe rakho exam sunday,take_note
+note koro password change korte hobe,take_note
+save a note project deadline friday,take_note
+মনে রাখো কাল ক্লাস আছে,take_note
+downloads folder kholo,open_folder
+documents folder open koro,open_folder
+ডাউনলোড ফোল্ডার খোলো,open_folder
+ডকুমেন্টস খোলো,open_folder
+open downloads,open_folder
+open my documents folder,open_folder
+desktop folder kholo,open_folder
+ডেস্কটপ ফোল্ডার খোলো,open_folder
+open the pictures folder,open_folder
+pictures folder e jao,open_folder
+hi,greeting
+hello,greeting
+হ্যালো,greeting
+কেমন আছো,greeting
+kemon acho,greeting
+assalamualaikum,greeting
+আসসালামু আলাইকুম,greeting
+good morning,greeting
+ki obostha,greeting
+hey there,greeting
+ki khobor,greeting
+tumi ke,about_self
+তুমি কে,about_self
+who are you,about_self
+tumi ki korte paro,about_self
+তুমি কী করতে পারো,about_self
+what can you do,about_self
+tomar nam ki,about_self
+তোমার নাম কী,about_self
+what is your name,about_self
+tomake ke banaise,about_self
+dhonnobad,thanks
+ধন্যবাদ,thanks
+thanks,thanks
+thank you,thanks
+thanks bro,thanks
+অনেক ধন্যবাদ,thanks
+thank you so much,thanks
+shukria,thanks
+valo kaj korecho,thanks
+good job,thanks
